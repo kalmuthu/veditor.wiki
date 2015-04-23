@@ -1,29 +1,29 @@
-Jump to definition
+Jump to definition ( CTRL + \)
 ![](https://github.com/kalmuthu/v-editor/blob/master/docs/definition.png)
 
 
-Jump to Reference
+Jump to Reference ( CTRL + r) or (CTRL + e + r)
 ![](https://github.com/kalmuthu/v-editor/blob/master/docs/reference.png)
 
 
 
-Find files
+Find files (CTRL + p)
 ![](https://github.com/kalmuthu/v-editor/blob/master/docs/path.png)
 
 
 
-Find strings
+Find strings ( CTRL + gg) or (CTRL + g) or (CTRL + f)
 ![](https://github.com/kalmuthu/v-editor/blob/master/docs/grep.png)
 
 
-Auto complete
+Auto complete( just press . or -> )
 ![](https://github.com/kalmuthu/v-editor/blob/master/docs/autocomplete.png)
 
 
-sub-pattern
+sub-pattern ( CTRL + T)
 ![](https://github.com/kalmuthu/v-editor/blob/master/docs/sub-pattern.png)
 
-Taglist
+Taglist ( F9 )
 ![](https://github.com/kalmuthu/v-editor/blob/master/docs/taglist.png)
 
 
