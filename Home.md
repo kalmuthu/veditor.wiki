@@ -23,7 +23,7 @@ Auto complete( just press . or -> )
 sub-pattern ( CTRL + T)
 ![](https://github.com/kalmuthu/v-editor/blob/master/docs/sub-pattern.png)
 
-Taglist ( F9 )
+Taglist ( F9 ) or ( CTRL + T)
 ![](https://github.com/kalmuthu/v-editor/blob/master/docs/taglist.png)
 
 
