@@ -1,4 +1,4 @@
-Jump to definition ( CTRL + \)
+Jump to definition ( CTRL + \\)
 ![](https://github.com/kalmuthu/v-editor/blob/master/docs/definition.png)
 
 
