@@ -1,4 +1,4 @@
-Jump to definition ( CTRL + \\)
+Jump to definition ( CTRL + \\) or (CTRL + e + x)
 ![](https://github.com/kalmuthu/v-editor/blob/master/docs/definition.png)
 
 
@@ -7,7 +7,7 @@ Jump to Reference ( CTRL + r) or (CTRL + e + r)
 
 
 
-Find files (CTRL + p)
+Find files (CTRL + e + p)
 ![](https://github.com/kalmuthu/v-editor/blob/master/docs/path.png)
 
 
