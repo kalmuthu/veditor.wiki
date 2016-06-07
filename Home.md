@@ -30,6 +30,6 @@ Jump/return Back to previous navigation  (CTRL -D)
 ![](https://github.com/kalmuthu/v-editor/blob/master/docs/grep.png)
 
 Multiple Word highlight
-
+![](https://github.com/kalmuthu/veditor/blob/master/docs/highlight.png)
 
 
