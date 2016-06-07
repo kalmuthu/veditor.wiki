@@ -20,14 +20,14 @@ Auto complete( just press . or -> )
 ![](https://github.com/kalmuthu/v-editor/blob/master/docs/autocomplete.png)
 
 
-sub-pattern ( CTRL + T)
+sub-pattern ( CTRL + SS)
 ![](https://github.com/kalmuthu/v-editor/blob/master/docs/sub-pattern.png)
 
-Taglist ( F9 ) or ( CTRL + T)
+Navigation List ( CTRL + T)
 ![](https://github.com/kalmuthu/v-editor/blob/master/docs/taglist.png)
 
-
-<CTRL -D> => Return back to previous nevigation
+Return Back to previous navigation
+<CTRL -D> => Return back to previous navigation
 
 
 
