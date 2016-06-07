@@ -20,15 +20,16 @@ Auto complete( just press . or -> )
 ![](https://github.com/kalmuthu/v-editor/blob/master/docs/autocomplete.png)
 
 
-sub-pattern ( CTRL + SS)
+Find within a file or find within a search result( CTRL + SS)
 ![](https://github.com/kalmuthu/v-editor/blob/master/docs/sub-pattern.png)
 
 Navigation List ( CTRL + T)
 ![](https://github.com/kalmuthu/v-editor/blob/master/docs/taglist.png)
 
-Return Back to previous navigation
-  (CTRL -D) => Return back to previous navigation
+Jump/return Back to previous navigation  (CTRL -D)
+![](https://github.com/kalmuthu/v-editor/blob/master/docs/grep.png)
 
+Multiple Word highlight
 
 
 
