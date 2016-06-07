@@ -27,7 +27,7 @@ Navigation List ( CTRL + T)
 ![](https://github.com/kalmuthu/v-editor/blob/master/docs/taglist.png)
 
 Return Back to previous navigation
-<CTRL -D> => Return back to previous navigation
+  (CTRL -D) => Return back to previous navigation
 
 
 
